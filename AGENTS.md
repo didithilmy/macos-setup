@@ -22,5 +22,5 @@ A chezmoi source repository that sets up a developer Mac. It is public.
 
 ## Checks
 
-    bash -n bootstrap.sh run_onchange_after_*.sh
+    for file in bootstrap.sh run_onchange_after_*.sh; do bash -n "$file"; done
     chezmoi diff
