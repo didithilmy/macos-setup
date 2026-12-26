@@ -16,7 +16,8 @@ set -eo pipefail
 platform=darwinx64
 [ "$(uname -m)" = arm64 ] && platform=darwinarm64
 version=$(curl -fsSL "https://api.sdkman.io/2/candidates/java/$platform/versions/all" \
-  | tr ',' '\n' | grep -E "^$1(\.[0-9]+)*-tem$" | sort -V | tail -1)
+  | tr -s ', \r' '\n' | grep -E "^$1(\.[0-9]+)*(\+[0-9]+)?-tem$" | sort -V | tail -1) \
+  || { echo "No Temurin JDK $1 found in SDKMAN for $platform" >&2; exit 1; }
 set +e
 source "$HOME/.sdkman/bin/sdkman-init.sh"
 sdkman_auto_answer=true
