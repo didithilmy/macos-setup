@@ -12,6 +12,7 @@ brew "bash"
 
 # Languages and build tools
 brew "uv"
+brew "opencode"
 
 # Apps
 cask "intellij-idea"
