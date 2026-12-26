@@ -14,6 +14,8 @@ brew "bash"
 brew "uv"
 brew "opencode"
 brew "kubernetes-cli"
+brew "awscli"
+brew "hashicorp/tap/terraform", trusted: true
 
 # Apps
 cask "intellij-idea"
