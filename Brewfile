@@ -13,6 +13,7 @@ brew "bash"
 # Languages and build tools
 brew "uv"
 brew "opencode"
+brew "kubernetes-cli"
 
 # Apps
 cask "intellij-idea"
@@ -20,6 +21,7 @@ cask "visual-studio-code"
 cask "docker-desktop"
 cask "iterm2"
 cask "rex-app"
+cask "lens"
 cask "claude"
 cask "chatgpt"
 cask "google-chrome"
