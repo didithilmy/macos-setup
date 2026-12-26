@@ -1,0 +1,15 @@
+for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
+  [ -x "$brew_path" ] && eval "$("$brew_path" shellenv)" && break
+done
+unset brew_path
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+
+command -v conda >/dev/null && eval "$(conda shell.zsh hook)"
+command -v fzf >/dev/null && source <(fzf --zsh)
+
+[ -f "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"
+
+export SDKMAN_DIR="$HOME/.sdkman"
+[ -s "$SDKMAN_DIR/bin/sdkman-init.sh" ] && . "$SDKMAN_DIR/bin/sdkman-init.sh"

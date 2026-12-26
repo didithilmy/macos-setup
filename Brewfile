@@ -1,0 +1,25 @@
+# Command-line tools
+brew "chezmoi"
+brew "git"
+brew "gh"
+brew "glab"
+brew "jq"
+brew "yq"
+brew "ripgrep"
+brew "fzf"
+brew "tmux"
+brew "bash"
+
+# Languages and build tools
+brew "uv"
+
+# Apps
+cask "intellij-idea"
+cask "visual-studio-code"
+cask "docker-desktop"
+cask "iterm2"
+cask "claude"
+cask "chatgpt"
+cask "google-chrome"
+cask "claude-code"
+cask "miniconda"

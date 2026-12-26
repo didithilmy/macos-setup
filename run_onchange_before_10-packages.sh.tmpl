@@ -1,0 +1,10 @@
+#!/bin/bash
+# Brewfile hash: {{ include "Brewfile" | sha256sum }}
+set -eo pipefail
+
+for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
+  [ -x "$brew_path" ] && eval "$("$brew_path" shellenv)" && break
+done
+
+brew bundle --file={{ joinPath .chezmoi.sourceDir "Brewfile" | quote }}
+conda config --set auto_activate_base false
