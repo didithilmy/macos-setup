@@ -33,7 +33,7 @@ backup_dotfiles() {
 
 apply_dotfiles() {
   if [ -d "$HOME/.local/share/chezmoi/.git" ]; then
-    chezmoi update --init </dev/tty
+    chezmoi update </dev/tty
   else
     chezmoi init --apply "$repo_url" </dev/tty
   fi

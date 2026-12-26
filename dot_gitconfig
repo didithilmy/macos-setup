@@ -1,6 +1,6 @@
 [user]
-    name = {{ .name | quote }}
-    email = {{ .email | quote }}
+    name = Muhammad Hilmy
+    email = git@hilmy.me
 [init]
     defaultBranch = main
 [pull]

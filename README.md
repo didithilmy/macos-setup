@@ -4,7 +4,7 @@
 
     curl -fsSL https://raw.githubusercontent.com/didithilmy/macos-setup/main/bootstrap.sh | bash
 
-It installs Homebrew and chezmoi, asks for your Git name and email, then installs everything.
+It installs Homebrew and chezmoi, then installs everything.
 It replaces ~/.zshrc and ~/.gitconfig, after saving a timestamped backup of each.
 Keep machine-only settings in ~/.zshrc.local and ~/.gitconfig.local.
 
