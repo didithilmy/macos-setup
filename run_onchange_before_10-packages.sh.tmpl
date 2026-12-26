@@ -7,4 +7,4 @@ for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
 done
 
 brew bundle --file={{ joinPath .chezmoi.sourceDir "Brewfile" | quote }}
-conda config --set auto_activate_base false
+conda config --set auto_activate false
