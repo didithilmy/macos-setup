@@ -9,7 +9,6 @@ brew "ripgrep"
 brew "fzf"
 brew "tmux"
 brew "bash"
-brew "mas"
 
 # Languages and build tools
 brew "uv"

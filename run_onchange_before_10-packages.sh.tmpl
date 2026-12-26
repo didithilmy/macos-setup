@@ -8,9 +8,3 @@ done
 
 brew bundle --file={{ joinPath .chezmoi.sourceDir "Brewfile" | quote }}
 conda config --set auto_activate_base false
-
-# Proton Authenticator is only on the Mac App Store. A failure here must not stop the setup.
-if [ ! -d "/Applications/Proton Authenticator.app" ]; then
-  mas get 6741758667 \
-    || echo "Proton Authenticator not installed. Sign in to the App Store, then run: mas get 6741758667" >&2
-fi

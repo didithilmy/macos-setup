@@ -12,7 +12,8 @@ Keep machine-only settings in ~/.zshrc.local and ~/.gitconfig.local.
 
 To preview changes later, run `chezmoi diff`.
 
-Sign in to the App Store before running it, so that Proton Authenticator can be installed.
+Install Proton Authenticator by hand from the App Store, as it cannot be scripted:
+https://apps.apple.com/app/id6741758667
 
 ## Changing things
 

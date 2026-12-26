@@ -57,6 +57,7 @@ main() {
   backup_dotfiles
   apply_dotfiles
   echo "Done. Open a new terminal."
+  echo "Install Proton Authenticator from the App Store: https://apps.apple.com/app/id6741758667"
 }
 
 main "$@"
