@@ -13,6 +13,15 @@ load_brew() {
   return 1
 }
 
+enable_touch_id_for_sudo() {
+  local pam_file="/etc/pam.d/sudo_local" answer
+  [ -f "$pam_file.template" ] && [ ! -e "$pam_file" ] || return 0
+  read -r -p "Use Touch ID for sudo on this Mac? [y/N] " answer </dev/tty
+  [[ "$answer" =~ ^[Yy]$ ]] || return 0
+  sed 's/^#auth/auth/' "$pam_file.template" | sudo tee "$pam_file" >/dev/null \
+    || echo "Could not enable Touch ID; continuing without it." >&2
+}
+
 install_homebrew() {
   load_brew && return
   local installer
@@ -42,6 +51,7 @@ apply_dotfiles() {
 main() {
   [ "$(uname -s)" = Darwin ] || { echo "This script is for macOS only." >&2; exit 1; }
   export HOMEBREW_CASK_OPTS="--adopt"
+  enable_touch_id_for_sudo
   install_homebrew
   brew install chezmoi
   backup_dotfiles

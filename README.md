@@ -5,6 +5,8 @@
     curl -fsSL https://raw.githubusercontent.com/didithilmy/macos-setup/main/bootstrap.sh | bash
 
 It installs Homebrew and chezmoi, then installs everything.
+On macOS 14 or later it first offers to use Touch ID for sudo. This applies to all sudo
+commands on that Mac. To undo it, delete /etc/pam.d/sudo_local with sudo.
 It replaces ~/.zshrc and ~/.gitconfig, after saving a timestamped backup of each.
 Keep machine-only settings in ~/.zshrc.local and ~/.gitconfig.local.
 
