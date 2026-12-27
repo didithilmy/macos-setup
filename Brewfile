@@ -20,7 +20,7 @@ brew "hashicorp/tap/terraform", trusted: true
 # Apps
 cask "intellij-idea"
 cask "visual-studio-code"
-cask "docker-desktop"
+cask "rancher"
 cask "rex-app"
 cask "lens"
 cask "claude"

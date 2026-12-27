@@ -9,6 +9,8 @@ export NVM_DIR="$HOME/.nvm"
 command -v conda >/dev/null && eval "$(conda shell.zsh hook)"
 command -v fzf >/dev/null && source <(fzf --zsh)
 
+export PATH="$PATH:$HOME/.rd/bin"
+
 [ -f "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"
 
 export SDKMAN_DIR="$HOME/.sdkman"
