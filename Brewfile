@@ -15,6 +15,7 @@ brew "uv"
 brew "opencode"
 brew "kubernetes-cli"
 brew "awscli"
+brew "cloudflared"
 brew "hashicorp/tap/terraform", trusted: true
 
 # Apps
