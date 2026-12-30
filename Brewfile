@@ -8,6 +8,7 @@ brew "yq"
 brew "ripgrep"
 brew "fzf"
 brew "tmux"
+brew "watch"
 brew "bash"
 
 # Languages and build tools
